@@ -1,0 +1,6 @@
+ccxt>=4.4,<5
+numpy>=2.0,<3
+pandas>=2.2,<4
+PyYAML>=6.0,<7
+streamlit>=1.40,<2
+pytest>=8,<10
