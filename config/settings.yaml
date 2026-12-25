@@ -1,0 +1,24 @@
+market:
+  exchange: binance
+  symbols:
+    - BTC/USDT
+    - ETH/USDT
+  timeframe: 1h
+  history_days: 180
+
+strategy:
+  fast_ema: 20
+  slow_ema: 50
+  rsi_period: 14
+  momentum_period: 12
+  volatility_period: 20
+  entry_score: 0.60
+  exit_score: 0.35
+
+simulation:
+  initial_cash: 10000.0
+  risk_per_trade: 0.01
+  max_position_fraction: 0.25
+  fee_rate: 0.001
+  slippage_rate: 0.0005
+  stop_loss_fraction: 0.03
